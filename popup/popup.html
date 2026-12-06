@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Speed 4X</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <div class="top-row">
+      <span class="speed-value" id="speedValue">1.0x</span>
+      <button type="button" class="reset-btn" id="resetBtn" title="Reset to 1.0x">1.0x</button>
+    </div>
+
+    <div class="bar-row" id="barRow" title="Drag or scroll to adjust speed (0.2x – 4.0x)">
+      <button type="button" class="edge-btn" id="minusBtn" aria-label="Decrease speed by 0.1x">−</button>
+      <input
+        type="range"
+        id="speedSlider"
+        min="0.2"
+        max="4"
+        step="0.1"
+        value="1"
+        aria-label="Playback speed"
+      />
+      <button type="button" class="edge-btn" id="plusBtn" aria-label="Increase speed by 0.1x">+</button>
+    </div>
+  </div>
+
+  <script src="../shared/speed-utils.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
